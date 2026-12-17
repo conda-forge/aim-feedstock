@@ -14,9 +14,9 @@ source:
 
 build:
   # NOTE(hadim): windows is not available because of aimrocks missing there
-  number: 0
+  number: 1
   skip:
-    # restricted python does not support py313 yet 
+    # restricted python does not support py313 yet
     - py >= 313
     - win
   script: ${{ PYTHON }} -m pip install . -vv
