@@ -13,4 +13,4 @@ provider:
 test: native_and_emulated
 bot:
   automerge: false
-  inspection: update-grayskull
+  inspection: update
